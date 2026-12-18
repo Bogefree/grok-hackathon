@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mira</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: #140910; color: #fff5e8; }
+    body {
+      font-family: Menlo, ui-monospace, monospace;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      min-height: 100%;
+    }
+    canvas { width: 100%; height: 100%; display: block; }
+    footer {
+      display: grid;
+      gap: 12px;
+      padding: 16px 22px 22px;
+      background: linear-gradient(transparent, #140910 28%);
+    }
+    #caption {
+      min-height: 2.6em;
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.45;
+      color: #ffe05a;
+    }
+    .row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    button {
+      font: inherit;
+      color: #fff5e8;
+      background: #2a1220;
+      border: 1px solid #ff9ecc;
+      border-radius: 999px;
+      padding: 10px 16px;
+      cursor: pointer;
+    }
+    button[aria-pressed="true"] { background: #ff477c; color: #140910; border-color: #ff477c; }
+    button:disabled { opacity: 0.45; cursor: wait; }
+    #status { text-align: center; color: #ff9ecc; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <footer>
+    <div id="caption">She is waiting.</div>
+    <div class="row">
+      <button id="talk" type="button">Talk to Mira</button>
+      <button id="screen" type="button" disabled>Share screen</button>
+    </div>
+    <div id="status">The voice worker has to be running.</div>
+  </footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

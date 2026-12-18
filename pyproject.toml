@@ -1,0 +1,11 @@
+[project]
+name = "grok-hackathon"
+version = "0.1.0"
+description = "Percept-1 voice agent for LiveKit"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "livekit-agents~=1.8",
+    "livekit-plugins-mazed @ https://percept.mazed.ai/downloads/livekit_plugins_mazed-0.1.0-py3-none-any.whl",
+    "python-dotenv>=1.0",
+]
